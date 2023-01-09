@@ -2,8 +2,8 @@
   <img src="https://us-east-1.tixte.net/uploads/img.srnyx.xyz/banner_srnyx_transparent.png" alt="srnyx">
 </p>
 
-This wiki will give you information about the **Critical Colors** plugin!  
-If you see something that should be changed, please [open an issue](https://github.com/srnyx/critical-colors/issues/new/choose)
+This wiki will give you information about the **Stop Being An Idiot** plugin!  
+If you see something that should be changed, please [open an issue](https://github.com/srnyx/stop-being-an-idiot/issues/new/choose)
 
 - **[[Home]]**
 - **[[Commands and Permissions]]**
