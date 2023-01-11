@@ -3,7 +3,7 @@
 | Command                      | Description                           | Permission     |
 |:-----------------------------|:--------------------------------------|:---------------|
 | `/stopbeinganidiot reload`   | Reloads the config and messages files | `sbai.command` |
-| `/stopbeinganidiot [on|off]` | Enables/disables the plugin           | `sbai.command` |
+| `/stopbeinganidiot [on\|off]` | Enables/disables the plugin           | `sbai.command` |
 
 # Permissions
 
