@@ -4,8 +4,3 @@
 
 This wiki will give you information about the **Stop Being An Idiot** plugin!  
 If you see something that should be changed, please [open an issue](https://github.com/srnyx/stop-being-an-idiot/issues/new/choose)
-
-- **[[Home]]**
-- **[[Commands and Permissions]]**
-  - [[Commands|Commands and Permissions#commands]]
-  - [[Permissions|Commands and Permissions#permissions]]
